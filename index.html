@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard | Global Threat Monitor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="particles-bg"></div>
+
+    <div class="container">
+        <div class="status-badge">
+            <span class="pulse-dot"></span> System Live: Sentro DB
+        </div>
+
+        <header>
+            <h1>PhishGuard</h1>
+            <p class="subtitle">Real-time phishing detection using open-source intelligence.</p>
+        </header>
+
+        <div class="input-group">
+            <input type="text" id="urlInput" placeholder="Paste URL to analyze..." autocomplete="off">
+        </div>
+        
+        <button id="scanButton" onclick="scanURL()">Analyze Threat</button>
+
+        <div id="result" class="hidden"></div>
+
+        <div id="historySection" class="history-container">
+            <h3>Recent Scans</h3>
+            <div id="historyList"></div>
+        </div>
+        
+        <footer>
+            <p>Open-source security. No data is stored on our servers.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
